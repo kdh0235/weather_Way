@@ -1,0 +1,9 @@
+{
+  "name": "WeatherWay",
+  "short_name": "WeatherWay",
+  "lang": "ko",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f4faff",
+  "theme_color": "#eaf7ff"
+}
