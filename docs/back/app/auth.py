@@ -11,7 +11,7 @@ from collections import deque
 from fastapi import APIRouter, Depends, HTTPException, Request, Response
 from pydantic import BaseModel, Field, field_validator
 
-from app import database
+from database import database
 from app.services.passwords import hash_password, token_digest, verify_password
 
 router = APIRouter(prefix="/auth", tags=["auth"])

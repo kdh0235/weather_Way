@@ -7,7 +7,7 @@ from fastapi.exceptions import RequestValidationError
 from fastapi.responses import JSONResponse
 from pydantic import BaseModel, Field
 
-from app import database
+from database import database
 from app.auth import router as auth_router
 from app.services.route_ranking import RouteCandidate, RouteMode, rank_routes
 

@@ -1,6 +1,6 @@
 # SQLite 데이터베이스 구조
 
-서버 시작 시 이 폴더에 `weatherway.sqlite3`가 생성됩니다. 데이터 파일과 WAL 파일은 Git에서 제외합니다. 경로는 `WEATHERWAY_DATABASE_PATH` 환경 변수로 변경할 수 있습니다.
+서버 시작 시 이 폴더에 `weatherway.sqlite3`가 생성됩니다. 연결과 저장 코드는 `database.py`에 있습니다. 데이터 파일과 WAL 파일은 Git에서 제외합니다. 경로는 `WEATHERWAY_DATABASE_PATH` 환경 변수로 변경할 수 있습니다.
 
 ## users
 

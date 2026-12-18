@@ -9,7 +9,7 @@ from contextlib import closing
 from pathlib import Path
 
 DATABASE_PATH = Path(
-    os.environ.get("WEATHERWAY_DATABASE_PATH", str(Path(__file__).resolve().parents[1] / "data" / "weatherway.sqlite3"))
+    os.environ.get("WEATHERWAY_DATABASE_PATH", str(Path(__file__).resolve().parent / "weatherway.sqlite3"))
 )
 
 

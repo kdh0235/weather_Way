@@ -46,7 +46,7 @@ python -m uvicorn app.main:app --app-dir docs/back --reload
 - `POST /auth/login`은 아이디와 비밀번호를 확인하고 세션 쿠키를 발급합니다. 인증 실패는 401을 반환합니다.
 - `GET /auth/me`는 현재 계정을 조회하고 `POST /auth/logout`은 세션을 폐기합니다.
 
-기본 SQLite 파일은 `docs/back/data/weatherway.sqlite3`에 생성됩니다. 경로는 `WEATHERWAY_DATABASE_PATH`로 바꿀 수 있습니다. 파일은 Git에 포함하지 않습니다.
-테이블과 열 설명은 [데이터베이스 구조](data/README.md)를 참고하세요.
+기본 SQLite 파일은 `docs/back/database/weatherway.sqlite3`에 생성됩니다. 경로는 `WEATHERWAY_DATABASE_PATH`로 바꿀 수 있습니다. 파일은 Git에 포함하지 않습니다.
+연결 코드는 `docs/back/database/database.py`에 있습니다. 테이블과 열 설명은 [데이터베이스 구조](database/README.md)를 참고하세요.
 
 HTTPS 환경에서는 `WEATHERWAY_SECURE_COOKIE=true`를 설정하고 `WEATHERWAY_AUTH_ORIGINS`에 실제 프론트 주소를 쉼표로 구분해 지정합니다. 개발 기본값은 로컬 Vite와 API 주소를 허용합니다.

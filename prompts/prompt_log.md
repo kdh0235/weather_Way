@@ -113,3 +113,11 @@ AM 7:06:13 **[vite]** http proxy error: /routes/rank
 그리고 데이터베이스 폴더를 만들어서 넣어주고 데이터베이스의 구조를 설명하는 파일도 하나 만들어주셈.”
 - **결과 요약:** Python 3.9에서 DB 모듈을 불러올 때 발생한 타입 표기 오류를 수정했다. 개발 스크립트에 백엔드 준비 확인을 추가했다. SQLite 파일을 생성하고 `docs/back/data/README.md`에 구조를 정리했다. 백엔드가 8000 포트에서 시작되는 것을 확인했다.
 - **관련 산출물:** `docs/back/app/database.py`, `docs/back/app/auth.py`, `docs/back/data/README.md`, `docs/run/dev.sh`, `docs/run/dev.ps1`
+
+## P11 · 백엔드 · 실행기와 데이터베이스 폴더 정리
+
+- **도구 · 모델 · 대화 창:** Codex · 모델 정보는 대화 UI 기준 · 백엔드 작업 채팅
+- **프롬프트 원문:** “그래도 서버 연결이 안됨.
+그리고 database.py 파일이 데이터베이스 폴더로 안 옮겨졌음. 폴더명도 database로 변경.”
+- **결과 요약:** 8000 포트에 백엔드가 없음을 확인했다. `npm run dev`가 두 서버를 함께 시작하도록 변경했다. Vite 프록시를 통한 상태 조회가 성공했다. DB 파일과 연결 코드를 `docs/back/database/`로 옮겼다.
+- **관련 산출물:** `docs/run/dev.mjs`, `docs/front/package.json`, `docs/back/database/`, `docs/back/app/auth.py`, `docs/back/app/main.py`
