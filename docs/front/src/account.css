@@ -1,0 +1,84 @@
+.profile-button {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  font-size: 16px;
+  font-weight: 700;
+  text-decoration: none;
+  transition: background-color .18s ease, border-color .18s ease, box-shadow .18s ease, transform .12s ease;
+}
+.profile-label { display: inline; }
+.account-page {
+  display: grid;
+  place-items: start center;
+  padding: clamp(24px, 5vw, 64px) 16px;
+}
+.account-card {
+  width: min(100%, 480px);
+  padding: clamp(22px, 4vw, 40px);
+  border: 1px solid #dcecf5;
+  border-radius: 20px;
+  background: #fff;
+  box-shadow: var(--shadow);
+}
+.account-back {
+  color: #287da6;
+  font-size: 15px;
+  font-weight: 700;
+  text-decoration: none;
+}
+.account-back:hover { text-decoration: underline; }
+.account-heading { margin: 24px 0; }
+.account-heading h1 { margin: 6px 0; font-size: 30px; font-weight: 800; }
+.account-heading p { margin: 0; color: #62737e; font-size: 16px; }
+.account-fields { display: grid; grid-template-columns: 1fr; gap: 18px; }
+.signup-card { width: min(100%, 760px); }
+.signup-card .account-fields { grid-template-columns: 1fr; }
+.account-field { display: grid; gap: 7px; }
+.signup-card .account-field {
+  display: grid;
+  grid-template-columns: minmax(100px, 28%) minmax(0, 1fr);
+  align-items: center;
+  gap: 6px 12px;
+  min-height: 52px;
+  padding: 0 14px;
+  border: 1px solid #cddfe9;
+  border-radius: 10px;
+  background: #f9fdff;
+}
+.signup-card .account-field:focus-within { border-color: #42afe8; box-shadow: 0 0 0 3px rgba(66, 175, 232, .18); }
+.account-field label { color: #17242d; font-size: 16px; font-weight: 700; }
+.account-field input {
+  width: 100%;
+  min-height: 48px;
+  padding: 10px 12px;
+  border: 1px solid #cddfe9;
+  border-radius: 10px;
+  background: #f9fdff;
+  color: #121a21;
+  font: inherit;
+  font-size: 16px;
+}
+.account-field input::placeholder { color: #72838e; }
+.signup-card .account-field input { padding: 8px 0; border: 0; background: transparent; }
+.signup-card .account-field input:focus-visible { outline: none; }
+.account-submit { margin-top: 24px; }
+.account-notice { margin: 14px 0 0; color: #326b87; font-size: 15px; line-height: 1.5; }
+.account-error { color: #b42318; font-size: 14px; }
+.account-match { color: #25734b; font-size: 14px; }
+.account-field input[aria-invalid="true"], .signup-card .account-field:has(input[aria-invalid="true"]) { border-color: #b42318; }
+.account-field .account-error, .account-field .account-match { grid-column: 1 / -1; padding-bottom: 8px; }
+.account-switch { margin: 20px 0 0; text-align: center; color: #62737e; font-size: 15px; }
+.account-switch a { color: #287da6; font-weight: 700; margin-left: 4px; }
+@media (max-width: 540px) {
+  .topbar { gap: 10px; }
+  .profile-button { gap: 5px; padding: 5px 8px; }
+  .profile-label { display: inline; }
+  .profile-button .chevron { display: none; }
+  .account-fields { grid-template-columns: 1fr; gap: 14px; }
+  .signup-card .account-field { grid-template-columns: minmax(88px, 30%) minmax(0, 1fr); gap: 4px 8px; padding: 0 10px; }
+  .account-heading { margin: 20px 0; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .profile-button { transition: none; }
+}

@@ -1,0 +1,31 @@
+.route-card {
+  position: relative;
+}
+
+.route-card-featured:not(.route-selected) {
+  border-color: #e8eef1;
+  background: #fff;
+}
+
+.route-selected {
+  border-color: #81cdf3;
+  background: #f3faff;
+}
+
+.route-select {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  border: 0;
+  border-radius: inherit;
+  background: transparent;
+}
+
+.route-select:hover {
+  box-shadow: 0 0 0 1px #81cdf3;
+}
+
+.route-error {
+  color: #86551d;
+  font-size: 14px;
+}
